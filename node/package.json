@@ -1,0 +1,22 @@
+{
+  "name": "grove-worker-node",
+  "version": "1.0.0",
+  "description": "Grove Worker - Node.js workspace",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Add your test command here\" && exit 0",
+    "lint": "echo \"Add your lint command here (e.g., npx eslint .)\" && exit 0"
+  },
+  "keywords": [
+    "grove",
+    "worker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

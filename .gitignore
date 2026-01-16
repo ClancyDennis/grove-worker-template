@@ -1,0 +1,194 @@
+# ===========================
+# Environment & Dependencies
+# ===========================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/install-state.gz
+
+# Python
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rust
+target/
+**/*.rs.bk
+# Note: Cargo.lock is committed for binaries, ignored for libraries
+# Uncomment if this is a library:
+# Cargo.lock
+
+# Go
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Test binary
+*.test
+# Output of go coverage
+*.out
+# Go workspace
+go.work
+go.work.sum
+# Vendor directory (if not vendoring)
+# vendor/
+
+# ===========================
+# IDE & Editor
+# ===========================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains (IntelliJ, PyCharm, GoLand, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# ===========================
+# OS Generated
+# ===========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ===========================
+# Build & Output
+# ===========================
+
+# Build directories
+build/
+dist/
+out/
+bin/
+
+# Compiled files
+*.o
+*.a
+*.lib
+
+# ===========================
+# Environment & Secrets
+# ===========================
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+*.env
+
+# Secrets & credentials
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+.credentials
+
+# ===========================
+# Logs & Temp Files
+# ===========================
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temp files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ===========================
+# Project Specific
+# ===========================
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Documentation builds
+docs/_build/
+site/
+
+# Test artifacts
+.tox/
+.nox/

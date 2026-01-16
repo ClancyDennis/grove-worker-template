@@ -1,0 +1,11 @@
+# Grove Worker - Python Dependencies
+#
+# Install with: pip install -r requirements.txt
+#
+# To lock versions, run: pip freeze > requirements.txt
+# Or use pip-tools: pip-compile requirements.in
+
+# Add your dependencies here, for example:
+# requests>=2.28.0
+# pydantic>=2.0.0
+# python-dotenv>=1.0.0

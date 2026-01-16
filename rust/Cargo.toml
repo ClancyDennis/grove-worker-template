@@ -1,0 +1,19 @@
+[package]
+name = "grove-worker-rust"
+version = "1.0.0"
+edition = "2021"
+description = "Grove Worker - Rust workspace"
+license = "MIT"
+
+[dependencies]
+# Add your dependencies here, for example:
+# tokio = { version = "1", features = ["full"] }
+# serde = { version = "1", features = ["derive"] }
+# anyhow = "1"
+
+[dev-dependencies]
+# Add test dependencies here
+
+[profile.release]
+lto = true
+strip = true
