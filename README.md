@@ -1,5 +1,7 @@
 # Grove Worker Template
 
+> **TurtleBoss** — a recursive, skill-native agent kernel — lives in [turtleboss/](turtleboss/). See its [README](turtleboss/README.md) and [DESIGN.md](turtleboss/DESIGN.md).
+
 A multi-language workspace template for Grove workers. This repository provides organized workspaces for different programming languages with environment management best practices.
 
 ## Quick Start

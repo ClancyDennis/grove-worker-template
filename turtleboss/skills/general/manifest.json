@@ -1,0 +1,9 @@
+{
+  "name": "general",
+  "version": "0.1.0",
+  "description": "General-purpose coding and investigation skill: reads, searches, edits, and runs commands in the workspace. Use when no specialist skill fits.",
+  "tools": ["read", "search", "patch", "exec", "write_artifact", "read_ref", "search_refs"],
+  "allowedSkills": ["general", "system/ask-context"],
+  "maxDepth": 4,
+  "tokenBudget": 200000
+}

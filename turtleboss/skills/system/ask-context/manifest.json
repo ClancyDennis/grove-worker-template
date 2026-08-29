@@ -1,0 +1,9 @@
+{
+  "name": "system/ask-context",
+  "version": "0.1.0",
+  "description": "Answers questions about completed prior work, given its run or artifact refs. Distinguishes recorded evidence from inference.",
+  "tools": ["read_ref", "search_refs"],
+  "allowedSkills": [],
+  "maxDepth": 4,
+  "tokenBudget": 60000
+}

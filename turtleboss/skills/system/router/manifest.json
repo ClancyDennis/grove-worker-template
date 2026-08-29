@@ -1,0 +1,8 @@
+{
+  "name": "system/router",
+  "version": "0.1.0",
+  "description": "Selects the narrowest suitable skill for an objective and delegates to it. Entry point for objectives that don't name a skill.",
+  "tools": ["list_skills", "read_ref", "search_refs"],
+  "allowedSkills": ["general", "system/ask-context"],
+  "maxDepth": 4
+}
